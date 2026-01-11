@@ -1,0 +1,124 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yusuf\\source\\repos\\smashy_road_reloaded\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ACDF5734-1C20-4457-BBC8-48346D470C36}|smashy_road_reloaded\\smashy_road_reloaded.vbproj|c:\\users\\yusuf\\source\\repos\\smashy_road_reloaded\\smashy_road_reloaded\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ACDF5734-1C20-4457-BBC8-48346D470C36}|smashy_road_reloaded\\smashy_road_reloaded.vbproj|solutionrelative:smashy_road_reloaded\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACDF5734-1C20-4457-BBC8-48346D470C36}|smashy_road_reloaded\\smashy_road_reloaded.vbproj|c:\\users\\yusuf\\source\\repos\\smashy_road_reloaded\\smashy_road_reloaded\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{ACDF5734-1C20-4457-BBC8-48346D470C36}|smashy_road_reloaded\\smashy_road_reloaded.vbproj|solutionrelative:smashy_road_reloaded\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACDF5734-1C20-4457-BBC8-48346D470C36}|smashy_road_reloaded\\smashy_road_reloaded.vbproj|c:\\users\\yusuf\\source\\repos\\smashy_road_reloaded\\smashy_road_reloaded\\form1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ACDF5734-1C20-4457-BBC8-48346D470C36}|smashy_road_reloaded\\smashy_road_reloaded.vbproj|solutionrelative:smashy_road_reloaded\\form1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACDF5734-1C20-4457-BBC8-48346D470C36}|smashy_road_reloaded\\smashy_road_reloaded.vbproj|c:\\users\\yusuf\\source\\repos\\smashy_road_reloaded\\smashy_road_reloaded\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ACDF5734-1C20-4457-BBC8-48346D470C36}|smashy_road_reloaded\\smashy_road_reloaded.vbproj|solutionrelative:smashy_road_reloaded\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACDF5734-1C20-4457-BBC8-48346D470C36}|smashy_road_reloaded\\smashy_road_reloaded.vbproj|c:\\users\\yusuf\\source\\repos\\smashy_road_reloaded\\smashy_road_reloaded\\applicationevents.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ACDF5734-1C20-4457-BBC8-48346D470C36}|smashy_road_reloaded\\smashy_road_reloaded.vbproj|solutionrelative:smashy_road_reloaded\\applicationevents.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACDF5734-1C20-4457-BBC8-48346D470C36}|smashy_road_reloaded\\smashy_road_reloaded.vbproj|c:\\users\\yusuf\\source\\repos\\smashy_road_reloaded\\smashy_road_reloaded\\smashy_road_reloaded.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{ACDF5734-1C20-4457-BBC8-48346D470C36}|smashy_road_reloaded\\smashy_road_reloaded.vbproj|solutionrelative:smashy_road_reloaded\\smashy_road_reloaded.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\yusuf\\source\\repos\\smashy_road_reloaded\\smashy_road_reloaded\\Form1.Designer.vb",
+              "RelativeDocumentMoniker": "smashy_road_reloaded\\Form1.Designer.vb",
+              "ToolTip": "C:\\Users\\yusuf\\source\\repos\\smashy_road_reloaded\\smashy_road_reloaded\\Form1.Designer.vb*",
+              "RelativeToolTip": "smashy_road_reloaded\\Form1.Designer.vb*",
+              "ViewState": "AgIAACsAAAAAAAAAAAASwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-06-23T19:30:21.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class1.vb",
+              "DocumentMoniker": "C:\\Users\\yusuf\\source\\repos\\smashy_road_reloaded\\smashy_road_reloaded\\Class1.vb",
+              "RelativeDocumentMoniker": "smashy_road_reloaded\\Class1.vb",
+              "ToolTip": "C:\\Users\\yusuf\\source\\repos\\smashy_road_reloaded\\smashy_road_reloaded\\Class1.vb",
+              "RelativeToolTip": "smashy_road_reloaded\\Class1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-06-23T18:23:46.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "smashy_road_reloaded",
+              "DocumentMoniker": "C:\\Users\\yusuf\\source\\repos\\smashy_road_reloaded\\smashy_road_reloaded\\smashy_road_reloaded.vbproj",
+              "RelativeDocumentMoniker": "smashy_road_reloaded\\smashy_road_reloaded.vbproj",
+              "ToolTip": "C:\\Users\\yusuf\\source\\repos\\smashy_road_reloaded\\smashy_road_reloaded\\smashy_road_reloaded.vbproj",
+              "RelativeToolTip": "smashy_road_reloaded\\smashy_road_reloaded.vbproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003380|",
+              "WhenOpened": "2025-06-23T18:22:33.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationEvents.vb",
+              "DocumentMoniker": "C:\\Users\\yusuf\\source\\repos\\smashy_road_reloaded\\smashy_road_reloaded\\ApplicationEvents.vb",
+              "RelativeDocumentMoniker": "smashy_road_reloaded\\ApplicationEvents.vb",
+              "ToolTip": "C:\\Users\\yusuf\\source\\repos\\smashy_road_reloaded\\smashy_road_reloaded\\ApplicationEvents.vb",
+              "RelativeToolTip": "smashy_road_reloaded\\ApplicationEvents.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-06-23T18:22:28.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\yusuf\\source\\repos\\smashy_road_reloaded\\smashy_road_reloaded\\Form1.vb",
+              "RelativeDocumentMoniker": "smashy_road_reloaded\\Form1.vb",
+              "ToolTip": "C:\\Users\\yusuf\\source\\repos\\smashy_road_reloaded\\smashy_road_reloaded\\Form1.vb*",
+              "RelativeToolTip": "smashy_road_reloaded\\Form1.vb*",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-06-23T18:19:45.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\yusuf\\source\\repos\\smashy_road_reloaded\\smashy_road_reloaded\\Form1.vb",
+              "RelativeDocumentMoniker": "smashy_road_reloaded\\Form1.vb",
+              "ToolTip": "C:\\Users\\yusuf\\source\\repos\\smashy_road_reloaded\\smashy_road_reloaded\\Form1.vb [Design]*",
+              "RelativeToolTip": "smashy_road_reloaded\\Form1.vb [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-06-23T18:04:31.481Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

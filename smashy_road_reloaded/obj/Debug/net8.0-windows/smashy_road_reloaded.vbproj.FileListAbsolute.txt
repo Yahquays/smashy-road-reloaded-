@@ -1,0 +1,16 @@
+C:\Users\yusuf\source\repos\smashy_road_reloaded\smashy_road_reloaded\obj\Debug\net8.0-windows\smashy_road_reloaded.Form1.resources
+C:\Users\yusuf\source\repos\smashy_road_reloaded\smashy_road_reloaded\obj\Debug\net8.0-windows\smashy_road_reloaded.vbproj.GenerateResource.cache
+C:\Users\yusuf\source\repos\smashy_road_reloaded\smashy_road_reloaded\obj\Debug\net8.0-windows\smashy_road_reloaded.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yusuf\source\repos\smashy_road_reloaded\smashy_road_reloaded\obj\Debug\net8.0-windows\smashy_road_reloaded.AssemblyInfoInputs.cache
+C:\Users\yusuf\source\repos\smashy_road_reloaded\smashy_road_reloaded\obj\Debug\net8.0-windows\smashy_road_reloaded.AssemblyInfo.vb
+C:\Users\yusuf\source\repos\smashy_road_reloaded\smashy_road_reloaded\obj\Debug\net8.0-windows\smashy_road_reloaded.vbproj.CoreCompileInputs.cache
+C:\Users\yusuf\source\repos\smashy_road_reloaded\smashy_road_reloaded\bin\Debug\net8.0-windows\smashy_road_reloaded.exe
+C:\Users\yusuf\source\repos\smashy_road_reloaded\smashy_road_reloaded\bin\Debug\net8.0-windows\smashy_road_reloaded.deps.json
+C:\Users\yusuf\source\repos\smashy_road_reloaded\smashy_road_reloaded\bin\Debug\net8.0-windows\smashy_road_reloaded.runtimeconfig.json
+C:\Users\yusuf\source\repos\smashy_road_reloaded\smashy_road_reloaded\bin\Debug\net8.0-windows\smashy_road_reloaded.dll
+C:\Users\yusuf\source\repos\smashy_road_reloaded\smashy_road_reloaded\bin\Debug\net8.0-windows\smashy_road_reloaded.pdb
+C:\Users\yusuf\source\repos\smashy_road_reloaded\smashy_road_reloaded\obj\Debug\net8.0-windows\smashy_road_reloaded.dll
+C:\Users\yusuf\source\repos\smashy_road_reloaded\smashy_road_reloaded\obj\Debug\net8.0-windows\refint\smashy_road_reloaded.dll
+C:\Users\yusuf\source\repos\smashy_road_reloaded\smashy_road_reloaded\obj\Debug\net8.0-windows\smashy_road_reloaded.pdb
+C:\Users\yusuf\source\repos\smashy_road_reloaded\smashy_road_reloaded\obj\Debug\net8.0-windows\smashy_road_reloaded.genruntimeconfig.cache
+C:\Users\yusuf\source\repos\smashy_road_reloaded\smashy_road_reloaded\obj\Debug\net8.0-windows\ref\smashy_road_reloaded.dll
